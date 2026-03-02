@@ -1,0 +1,10 @@
+body{
+    background-color:rgb(146, 209, 240);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-family: Papyrus, sans-serif;
+
+}
